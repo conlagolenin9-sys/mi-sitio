@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: #a7c522; /* Azul */
+  padding: 20px;
+  color: rgb(171, 177, 168);
+  text-align:
+}
+body {
+  margin: 0;             
+  background-color: #168498;
+  font-family: Arial, sans-serif;
+}
+
+.menu {
+  background-color: rgba(179, 255, 0, 0.616);  
+  padding: 10px 0;
+  margin: 0;             
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content:;
+  margin: 0;             
+  padding: 0;             
+}
+
+.menu li {
+  margin: 0 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.seccion-sobre-mi {
+  background-color: #60f3db; 
+  padding: 20px;
+  margin: 10px;                 
+  color: #0a4e8c;            
+}
+
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 50px;
+            color: #7e2c2c;
+        }
+
+        #sobre-mi {
+            background-color: #F2DA57; 
+            text-align: center;/* Amarillo */
+        }
+
+        #galeria {
+            background-color: #F5A623; /* Naranja */
+        }
+
+        #intereses {
+            background-color: #7ED321; /* Verde */
+            text-align: center;
+
+        }
+
+        footer {
+            padding: 20px;
+            background-color: #F8E71C; 
+            text-align: center;
+        }
+
+        .imagenes img {
+            width: 200px;
+            margin: 10px;
+        }
